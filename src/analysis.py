@@ -9,6 +9,7 @@ Description:
     summaries with strict healthcare denominator standards.
 """
 
+import os
 import pandas as pd
 import numpy as np
 from typing import Dict, Any, List, Optional
@@ -98,6 +99,12 @@ def analyze_by_dimension(
         Formatted summary DataFrame sorted by readmission rate descending.
     """
     data = df.copy()
+    if target_col not in data.columns:
+        for candidate in ['readmitted_30_days', 'readmission_flag', 'readmission_30_days']:
+            if candidate in data.columns:
+                target_col = candidate
+                break
+
     if eligible_only and 'is_eligible_index_encounter' in data.columns:
         data = data[data['is_eligible_index_encounter'] == 1]
         
@@ -150,3 +157,15 @@ def generate_console_report(df: pd.DataFrame, title: str = "Hospital Readmission
         
     out.append("=" * 70)
     return "\n".join(out)
+
+
+if __name__ == '__main__':
+    data_path = 'data/processed/diabetic_data_cleaned.csv'
+    if os.path.exists(data_path):
+        print(f"Loading cleaned data from {data_path}...")
+        df_proc = pd.read_csv(data_path, low_memory=False)
+        report = generate_console_report(df_proc, "30-Day Patient Readmission Analysis")
+        print(report)
+    else:
+        print("Cleaned dataset not found. Run python3 src/build_processed_datasets.py first.")
+
