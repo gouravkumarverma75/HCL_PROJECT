@@ -1,0 +1,33 @@
+Patient_ID,Encounter_ID,Previous_Discharge_Date,Next_Admission_Date,Calculated_Day_Difference,Expected_Flag,Actual_Flag,Validation_Result,Clinical_Notes
+ANON_PT_001,1001,2023-01-10,2023-01-20,10,1,1,PASS,Readmitted after 10 days
+ANON_PT_001,1002,2023-01-24,NONE,N/A,0,0,PASS,Terminal encounter (No readmission)
+ANON_PT_002,2001,2023-02-05,2023-03-07,30,1,1,PASS,Readmitted exactly 30 days (boundary)
+ANON_PT_002,2002,2023-03-11,NONE,N/A,0,0,PASS,Terminal encounter (No readmission)
+ANON_PT_003,3001,2023-01-15,2023-02-15,31,0,0,PASS,Readmitted after 31 days (>30 days)
+ANON_PT_003,3002,2023-02-18,NONE,N/A,0,0,PASS,Terminal encounter (No readmission)
+ANON_PT_004,4001,2023-03-14,NONE,N/A,0,0,PASS,Single admission only
+ANON_PT_005,5001,2023-04-05,2023-04-15,10,1,1,PASS,Admission 1 in 30-day chain
+ANON_PT_005,5002,2023-04-20,2023-04-28,8,1,1,PASS,Admission 2 in 30-day chain
+ANON_PT_005,5003,2023-05-02,NONE,N/A,0,0,PASS,Admission 3 in chain (terminal)
+ANON_PT_MISSING,6001,2023-05-04,NONE,N/A,0,0,PASS,Missing Patient ID handled isolated
+ANON_PT_007,7001,2023-05-13,NONE,N/A,0,0,PASS,Duplicate removed; single encounter
+ANON_PT_008,8001,2023-06-03,2023-06-03,0,0,0,PASS,Hospital transfer to short-term hospital
+ANON_PT_008,8002,2023-06-08,NONE,N/A,0,0,PASS,Receiving hospital terminal encounter
+ANON_PT_009,9001,2023-06-30,2023-07-20,20,1,1,PASS,Out-of-order resolved chronologically
+ANON_PT_009,9002,2023-07-25,NONE,N/A,0,0,PASS,Chronological second encounter
+ANON_PT_010,10001,NULL,NONE,N/A,0,0,PASS,Missing discharge date excluded
+ANON_PT_011,11001,2023-01-16,2023-01-23,7,1,1,PASS,Readmitted after 7 days (Diabetes)
+ANON_PT_012,12001,2023-02-15,2023-03-01,14,1,1,PASS,Readmitted after 14 days (Respiratory)
+ANON_PT_013,13001,2023-03-06,2023-04-20,45,0,0,PASS,Readmitted after 45 days (>30 days)
+ANON_PT_014,14001,2023-04-18,NONE,N/A,0,0,PASS,Patient expired in hospital (ineligible)
+ANON_PT_015,15001,2023-05-08,2023-05-28,20,1,1,PASS,Readmitted after 20 days (Neoplasms)
+ANON_PT_016,16001,2023-06-14,NONE,N/A,0,0,PASS,Young adult single encounter
+ANON_PT_017,17001,2023-07-05,2023-08-03,29,1,1,PASS,Readmitted after 29 days (boundary)
+ANON_PT_018,18001,2023-08-13,2023-08-15,2,1,1,PASS,Rapid readmission after 2 days
+ANON_PT_019,19001,2023-09-04,NONE,N/A,0,0,PASS,Elective surgery single admission
+ANON_PT_020,20001,2023-09-14,2023-10-02,18,1,1,PASS,Readmitted after 18 days (Genitourinary)
+ANON_PT_021,21001,2023-09-24,2023-11-23,60,0,0,PASS,Readmitted after 60 days (>30 days)
+ANON_PT_022,22001,2023-10-08,NONE,N/A,0,0,PASS,Hospice discharge (ineligible)
+ANON_PT_023,23001,2023-10-14,2023-11-08,25,1,1,PASS,Readmitted after 25 days (Injury)
+ANON_PT_024,24001,2023-11-05,2023-11-10,5,1,1,PASS,Readmitted after 5 days (Musculoskeletal)
+ANON_PT_025,25001,2023-11-20,2023-12-02,12,1,1,PASS,Readmitted after 12 days (Respiratory)

@@ -1,0 +1,98 @@
+Diagnosis_Key,Primary_Diagnosis,Secondary_Diagnosis
+1,Circulatory,Injury
+2,Injury,Other
+3,Musculoskeletal,Other
+4,Injury,Respiratory
+5,Other,Circulatory
+6,Genitourinary,Neoplasms
+7,Other,Diabetes
+8,Other,Other
+9,Respiratory,Circulatory
+10,Injury,Circulatory
+11,Circulatory,Circulatory
+12,Other,Musculoskeletal
+13,Circulatory,Genitourinary
+14,Musculoskeletal,Diabetes
+15,Diabetes,Other
+16,Circulatory,Other
+17,Circulatory,Diabetes
+18,Other,Genitourinary
+19,Digestive,Other
+20,Circulatory,Respiratory
+21,Digestive,Neoplasms
+22,Respiratory,Respiratory
+23,Diabetes,Circulatory
+24,Genitourinary,Genitourinary
+25,Genitourinary,Other
+26,Neoplasms,Digestive
+27,Musculoskeletal,Genitourinary
+28,Digestive,Genitourinary
+29,Other,Digestive
+30,Digestive,Circulatory
+31,Digestive,Diabetes
+32,Circulatory,Digestive
+33,Diabetes,Genitourinary
+34,Injury,Diabetes
+35,Musculoskeletal,Injury
+36,Genitourinary,Circulatory
+37,Genitourinary,Digestive
+38,Respiratory,Other
+39,Respiratory,Neoplasms
+40,Genitourinary,Diabetes
+41,Neoplasms,Genitourinary
+42,Musculoskeletal,Circulatory
+43,Digestive,Respiratory
+44,Respiratory,Diabetes
+45,Neoplasms,Circulatory
+46,Circulatory,Musculoskeletal
+47,Respiratory,Genitourinary
+48,Injury,Genitourinary
+49,Musculoskeletal,Digestive
+50,Neoplasms,Diabetes
+51,Other,Injury
+52,Injury,Injury
+53,Respiratory,Injury
+54,Diabetes,Respiratory
+55,Neoplasms,Neoplasms
+56,Other,Respiratory
+57,Circulatory,Missing / Unknown
+58,Injury,Digestive
+59,Digestive,Injury
+60,Diabetes,Injury
+61,Circulatory,Neoplasms
+62,Digestive,Digestive
+63,Musculoskeletal,Musculoskeletal
+64,Neoplasms,Other
+65,Injury,Musculoskeletal
+66,Respiratory,Digestive
+67,Diabetes,Missing / Unknown
+68,Neoplasms,Respiratory
+69,Diabetes,Digestive
+70,Respiratory,Musculoskeletal
+71,Other,Neoplasms
+72,Musculoskeletal,Respiratory
+73,Genitourinary,Respiratory
+74,Diabetes,Diabetes
+75,Musculoskeletal,Neoplasms
+76,Injury,Missing / Unknown
+77,Diabetes,Musculoskeletal
+78,Genitourinary,Injury
+79,Missing / Unknown,Diabetes
+80,Neoplasms,Musculoskeletal
+81,Genitourinary,Musculoskeletal
+82,Neoplasms,Injury
+83,Missing / Unknown,Other
+84,Diabetes,Neoplasms
+85,Injury,Neoplasms
+86,Other,Missing / Unknown
+87,Digestive,Missing / Unknown
+88,Digestive,Musculoskeletal
+89,Missing / Unknown,Missing / Unknown
+90,Missing / Unknown,Genitourinary
+91,Genitourinary,Missing / Unknown
+92,Musculoskeletal,Missing / Unknown
+93,Missing / Unknown,Respiratory
+94,Missing / Unknown,Injury
+95,Missing / Unknown,Circulatory
+96,Respiratory,Missing / Unknown
+97,Neoplasms,Missing / Unknown

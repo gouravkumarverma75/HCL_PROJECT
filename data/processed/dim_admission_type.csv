@@ -1,0 +1,9 @@
+Admission_Type_Key,Admission_Type
+1,Emergency
+2,Urgent
+3,Elective
+4,Newborn
+5,Not Available
+6,NULL/Unknown
+7,Trauma Center
+8,Not Mapped

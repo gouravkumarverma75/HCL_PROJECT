@@ -1,0 +1,45 @@
+encounter_id,patient_id,admission_date,discharge_date,age,age_group,gender,race,admission_type,discharge_disposition,discharge_disposition_id,primary_diagnosis,diag_1,num_medications,time_in_hospital
+1001,P001,2023-01-05,2023-01-10,65,51-70,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,414.01,15,5.0
+1002,P001,2023-01-20,2023-01-24,65,51-70,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,428.0,18,4.0
+2001,P002,2023-02-01,2023-02-05,74,71+,Male,Caucasian,Urgent,Discharged to home,1,Diabetes,250.02,12,4.0
+2002,P002,2023-03-07,2023-03-11,74,71+,Male,Caucasian,Emergency,Discharged to home,1,Diabetes,250.6,14,4.0
+3001,P003,2023-01-10,2023-01-15,48,31-50,Female,AfricanAmerican,Elective,Discharged to home,1,Digestive,560.9,10,5.0
+3002,P003,2023-02-15,2023-02-18,48,31-50,Female,AfricanAmerican,Elective,Discharged to home,1,Digestive,560.81,9,3.0
+4001,P004,2023-03-10,2023-03-14,28,0-30,Male,Hispanic,Emergency,Discharged to home,1,Respiratory,493.9,7,4.0
+5001,P005,2023-04-01,2023-04-05,78,71+,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,428.0,22,4.0
+5002,P005,2023-04-15,2023-04-20,78,71+,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,428.2,24,5.0
+5003,P005,2023-04-28,2023-05-02,78,71+,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,428.9,25,4.0
+6001,,2023-05-01,2023-05-04,55,51-70,Male,Other,Emergency,Discharged to home,1,Injury,820.0,11,3.0
+7001,P007,2023-05-10,2023-05-13,62,51-70,Female,Caucasian,Elective,Discharged to home,1,Musculoskeletal,715.15,8,3.0
+7001,P007,2023-05-10,2023-05-13,62,51-70,Female,Caucasian,Elective,Discharged to home,1,Musculoskeletal,715.15,8,3.0
+8001,P008,2023-06-01,2023-06-03,69,51-70,Male,AfricanAmerican,Emergency,Transferred to another short-term hospital,2,Circulatory,410.71,14,2.0
+8002,P008,2023-06-03,2023-06-08,69,51-70,Male,AfricanAmerican,Trauma Center,Discharged to home,1,Circulatory,410.71,16,5.0
+9002,P009,2023-07-20,2023-07-25,53,51-70,Female,Caucasian,Emergency,Discharged to home,1,Diabetes,250.1,13,5.0
+9001,P009,2023-06-25,2023-06-30,53,51-70,Female,Caucasian,Emergency,Discharged to home,1,Diabetes,250.01,12,5.0
+10001,P010,2023-08-01,,71,71+,Male,Asian,Emergency,Discharged to home,1,Respiratory,486,10,
+11001,P011,2023-01-12,2023-01-16,64,51-70,Male,Caucasian,Emergency,Discharged to home,1,Diabetes,250.7,19,4.0
+11002,P011,2023-01-23,2023-01-28,64,51-70,Male,Caucasian,Emergency,Discharged to home,1,Diabetes,250.7,21,5.0
+12001,P012,2023-02-10,2023-02-15,72,71+,Female,Caucasian,Emergency,Discharged to home,1,Respiratory,491.21,16,5.0
+12002,P012,2023-03-01,2023-03-05,72,71+,Female,Caucasian,Emergency,Discharged to home,1,Respiratory,491.21,17,4.0
+13001,P013,2023-03-01,2023-03-06,58,51-70,Male,Hispanic,Urgent,Discharged to home,1,Genitourinary,599.0,11,5.0
+13002,P013,2023-04-20,2023-04-24,58,51-70,Male,Hispanic,Urgent,Discharged to home,1,Genitourinary,599.0,12,4.0
+14001,P014,2023-04-10,2023-04-18,82,71+,Female,Caucasian,Emergency,Expired,11,Circulatory,410.9,26,8.0
+15001,P015,2023-05-02,2023-05-08,67,51-70,Female,Caucasian,Elective,Discharged to home,1,Neoplasms,174.9,14,6.0
+15002,P015,2023-05-28,2023-06-02,67,51-70,Female,Caucasian,Emergency,Discharged to home,1,Neoplasms,174.9,15,5.0
+16001,P016,2023-06-12,2023-06-14,22,0-30,Male,AfricanAmerican,Emergency,Discharged to home,1,Injury,845.0,4,2.0
+17001,P017,2023-07-01,2023-07-05,76,71+,Male,Caucasian,Emergency,Discharged to home,1,Circulatory,427.31,18,4.0
+17002,P017,2023-08-03,2023-08-07,76,71+,Male,Caucasian,Emergency,Discharged to home,1,Circulatory,427.31,19,4.0
+18001,P018,2023-08-10,2023-08-13,83,71+,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,428.0,20,3.0
+18002,P018,2023-08-15,2023-08-22,83,71+,Female,Caucasian,Emergency,Discharged to home,1,Circulatory,428.0,22,7.0
+19001,P019,2023-09-01,2023-09-04,44,31-50,Male,Caucasian,Elective,Discharged to home,1,Digestive,540.9,8,3.0
+20001,P020,2023-09-10,2023-09-14,61,51-70,Female,AfricanAmerican,Emergency,Discharged to home,1,Genitourinary,590.80,15,4.0
+20002,P020,2023-10-02,2023-10-06,61,51-70,Female,AfricanAmerican,Emergency,Discharged to home,1,Genitourinary,590.80,16,4.0
+21001,P021,2023-09-20,2023-09-24,55,51-70,Male,Hispanic,Urgent,Discharged to home,1,Diabetes,250.00,10,4.0
+21002,P021,2023-11-23,2023-11-27,55,51-70,Male,Hispanic,Emergency,Discharged to home,1,Diabetes,250.40,12,4.0
+22001,P022,2023-10-01,2023-10-08,88,71+,Female,Caucasian,Emergency,Hospice / home,13,Neoplasms,199.1,20,7.0
+23001,P023,2023-10-10,2023-10-14,75,71+,Male,Caucasian,Emergency,Discharged to home,1,Injury,820.8,14,4.0
+23002,P023,2023-11-08,2023-11-13,75,71+,Male,Caucasian,Emergency,Discharged to home,1,Injury,820.8,15,5.0
+24001,P024,2023-11-01,2023-11-05,68,51-70,Female,Caucasian,Elective,Discharged to home,1,Musculoskeletal,715.35,12,4.0
+24002,P024,2023-11-10,2023-11-15,68,51-70,Female,Caucasian,Emergency,Discharged to home,1,Musculoskeletal,715.35,14,5.0
+25001,P025,2023-11-15,2023-11-20,59,51-70,Male,AfricanAmerican,Emergency,Discharged to home,1,Respiratory,486,17,5.0
+25002,P025,2023-12-02,2023-12-06,59,51-70,Male,AfricanAmerican,Emergency,Discharged to home,1,Respiratory,486,18,4.0
