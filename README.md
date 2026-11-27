@@ -291,3 +291,4 @@ When recording a 5 to 7-minute portfolio presentation:
 3. **Oracle SQL Star Schema & Self-Join (1.5 min):** Walk through `04_readmission_queries.sql` explaining the SQL self-join with `ROW_NUMBER()` and `LEAD()`.
 4. **Power BI Dashboard Walkthrough (2 min):** Navigate Pages 1–4 (Executive Overview, Demographics, Readmission Analysis, Data Quality Audit).
 5. **Business Recommendations & Wrap-up (1 min):** Highlight key recommendations (diabetic care pathways, high-utilizer navigation, geriatric support).
+# HCL_project1
